@@ -1,7 +1,3 @@
-Based on the code structure and file names visible in your screenshot, here is a professional GitHub README.md for your project.
-
-I have titled it "CineSense AI" based on your git remote URL, but you can change the title if you prefer.
-
 CineSense AI 🎬🤖
 CineSense AI is a sentiment analysis web application that uses Deep Learning (Simple RNN) to classify movie reviews as either Positive or Negative. Trained on the IMDb dataset, this tool allows users to input any text review and get real-time sentiment feedback via a clean Streamlit interface.
 
